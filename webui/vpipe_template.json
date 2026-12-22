@@ -15,7 +15,7 @@
    "iports": [],
    "config": {
     "url": [
-     "/Users/a1-6/h3-lab/assets/t1_first.png"
+     ""
     ]
    }
   },
@@ -208,7 +208,7 @@
     }
    ],
    "config": {
-    "output_url": "/Users/a1-6/h3-lab/runs/T4_vpipe_turbo6/out.mp4",
+    "output_url": "",
     "enable_video": true,
     "enable_audio": true
    }

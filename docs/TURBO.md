@@ -68,7 +68,7 @@ cp -cR MiniMax-H3 MiniMax-H3-turbo
 
 ```bash
 cd ~/h3-studio
-python3 tools/fold_turbo_lora.py \
+uv run --with numpy python tools/fold_turbo_lora.py \
   --checkpoint models/MiniMax-H3/FL2VA/transformer \
   --lora models/loras/minimax_h3_turbo_v4_step600_ema.safetensors \
   --out models/MiniMax-H3-turbo/FL2VA/transformer
@@ -85,11 +85,11 @@ HF_HUB_DISABLE_XET=1 uv run --with huggingface_hub hf download \
   lightx2v/Minimax-h3-Turbo minimax_h3_ref2v_turbo_8step_v1.0_768p_bf16.safetensors --local-dir .
 
 cd ~/h3-studio
-python3 tools/convert_lightx2v_lora.py \
+uv run --with numpy python tools/convert_lightx2v_lora.py \
   models/loras/minimax_h3_ref2v_turbo_8step_v1.0_768p_bf16.safetensors \
   models/loras/ref2v_8step_768p_h3raw.safetensors --check
 
-python3 tools/fold_turbo_lora.py \
+uv run --with numpy python tools/fold_turbo_lora.py \
   --checkpoint models/MiniMax-H3/Ref2VA/transformer \
   --lora models/loras/ref2v_8step_768p_h3raw.safetensors \
   --out models/MiniMax-H3-turbo/Ref2VA/transformer

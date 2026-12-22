@@ -91,7 +91,7 @@ cd ~/h3-studio/models/vpipe-work
 ```
 
 成功时它会打印检测结果，应该是 `[minimax-h3-fl2va, by diffusers] text, image -> video, audio`。
-界面在第一次跑 vPipe 任务时也会自动补做这一步，所以这条命令主要用来确认能注册成功。
+这一步不能跳过：界面要看到工作目录里有注册表文件 `data.mdb`，才认为 vPipe 装好了，没有它就选不了 vPipe。
 
 > **别用 Comfy-Org 的重打包**。vPipe 文档里的流程默认下载 `Comfy-Org/MiniMax-H3`（115 GB），
 > 但那份重打包的音频 VAE 张量命名和 vPipe 的加载器不一致，读不了，**出来的片子没有声音**。

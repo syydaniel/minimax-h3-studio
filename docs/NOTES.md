@@ -10,7 +10,7 @@ MiniMax-H3 于 2026 年 7 月发布，是一个 33B 参数的有声视频生成�
 |---|---|---|
 | [SGLang Diffusion](https://github.com/sgl-project/sglang) | NVIDIA / AMD / 昇腾 | 官方推荐，最快（8×H200 上 5 秒视频约 40 秒），但不支持 Mac |
 | [vLLM-Omni](https://github.com/vllm-project/vllm-omni) | NVIDIA | 同上 |
-| [vPipe](https://github.com/tgo-app-dev/vpipe) | Apple Silicon | 能跑，但它的 int8 GEMM 和 SageAttention 加速只在 M5 上生效；设计目标是 16 GB 小内存，靠权重流式加载换内存，大内存机器上反而吃亏 |
+| [vPipe](https://github.com/tgo-app-dev/vpipe) | Apple Silicon | 选型时没用它：设计目标是 16 GB 小内存，当时判断大内存机器上会吃亏。后来在 M3 Max 128 GB 上实测，同样步数比 h3.c 快 1.4 到 1.7 倍，现在是可选引擎，见 [VPIPE.md](VPIPE.md) |
 | [h3.c](https://github.com/antirez/h3.c) | Apple Silicon | 原生 Metal 实现，明确支持 M3 Max，全常驻，任务类型齐全（文生视频、首尾帧、参考）。选定 |
 
 ## 2. 权重下载
