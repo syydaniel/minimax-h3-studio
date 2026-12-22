@@ -1,6 +1,6 @@
 # H3 Studio
 
-在 Apple Silicon Mac 上本地运行 [MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3)（有声视频生成模型）的一站式工具包：
+在 Apple Silicon Mac 上本地运行 [MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3)（有声视频生成模型）的工具包：
 推理引擎 [h3.c](https://github.com/antirez/h3.c) 的源码、一键安装和权重下载脚本，以及一个本地 Web 界面。
 
 > 只支持 Apple Silicon（M 系列）Mac。h3.c 只有 Metal 后端。
